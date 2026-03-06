@@ -1,0 +1,30 @@
+================================================
+SLA: Transfer to Other Banks Module
+
+Base Users:          10,000 (Y1)
+Projected Users Y5:  20,736
+
+Performance Thresholds:
+
+Metric                  │ Target
+────────────────────────┼────────────────────
+Avg Response Time       │ < 2,000 ms
+P90 Response Time       │ < 3,000 ms
+P95 Response Time       │ < 4,000 ms
+P99 Response Time       │ < 5,000 ms
+Error Rate              │ < 1%
+TPS (Y1)                │ ≥ 0.004
+TPS (Y5)                │ ≥ 0.009
+Concurrent Users (Y1)   │ 8
+Concurrent Users (Y5)   │ 16
+CPU Usage               │ < 80%
+Memory Usage            │ < 75%
+Availability/Uptime     │ 99.9% (banking standard)
+─────────────────────────────────────────────
+
+Test Types Required:
+Load Test      → 10 concurrent users, 2 mins
+Stress Test    → 100 concurrent users, 3 mins
+Spike Test     → Normal 8 + Burst 80 users
+Endurance Test → 8 concurrent users, 10 mins
+================================================

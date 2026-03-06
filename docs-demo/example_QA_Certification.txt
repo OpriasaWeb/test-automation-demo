@@ -1,0 +1,34 @@
+================================================
+        QA PERFORMANCE TEST CERTIFICATE
+
+Project:      Online Banking - Fund Transfer
+Module:       Transfer to Other Banks
+Version:      v2.3.1
+Test Date:    March 2026
+Tested By:    Jeremy Opriasa
+Tool Used:    Apache JMeter 5.6.3
+
+SLA COMPLIANCE RESULTS:
+─────────────────────────────────────────────
+Metric              │ SLA Target  │ Actual   │ Status
+────────────────────┼─────────────┼──────────┼───────
+Avg Response Time   │ < 2,000ms   │ 1,250ms  │ PASS
+P90 Response Time   │ < 3,000ms   │ 2,100ms  │ PASS
+P95 Response Time   │ < 4,000ms   │ 2,800ms  │ PASS
+Error Rate          │ < 1%        │ 0.3%     │ PASS
+TPS                 │ ≥ 50        │ 78       │ PASS
+Concurrent Users    │ 500         │ 500      │ PASS
+CPU Usage           │ < 80%       │ 65%      │ PASS
+Memory Usage        │ < 75%       │ 60%      │ PASS
+─────────────────────────────────────────────
+
+OVERALL RESULT:  PASSED
+
+Remarks:
+All performance metrics are within the agreed
+SLA thresholds. System is approved for release.
+
+Certified by:  Jeremy Cruz (QA Engineer)
+Approved by:   [Manager Name]
+Date:          March 2026
+================================================
